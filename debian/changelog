@@ -1,3 +1,9 @@
+pplug-batt (1.13) trixie; urgency=medium
+
+  ! Updated German translation
+
+ -- Simon Long <simon@raspberrypi.com>  Mon, 07 Dec 2026 12:53:50 +0000
+
 pplug-batt (1.12) trixie; urgency=medium
 
   * Fall back to reporting capacity if charge and energy not available
